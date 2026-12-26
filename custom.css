@@ -1,0 +1,41 @@
+
+.sheet__title{font-size:clamp(4rem,12.5vw,13rem)}
+.site-nav .text-link{font-size:14px}
+.sky__time a{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:700px){.site-nav{gap:12px}.site-nav .nav-back{display:none}.brand__name{font-size:16px}.site-nav .text-link{font-size:12px}.site-nav .link{font-size:13px}.site-nav .btn{padding:10px}.sheet__title{font-size:20vw}}
+@media(max-width:430px){.brand__name{display:none}.site-header{gap:8px}.site-nav{gap:10px}}
+
+/* Keep navigation readable over both dark scenes and the light cockpit. */
+.site-header{gap:12px}
+.brand{background:rgba(22,9,35,.88);border-radius:12px;padding:6px 10px 6px 6px}
+.site-nav{background:rgba(22,9,35,.88);border:1px solid rgba(246,232,255,.2);border-radius:12px;padding:8px 12px;backdrop-filter:blur(12px)}
+.site-nav .link{min-height:36px;display:inline-flex;align-items:center}
+.mobile-menu{display:none}
+.fcard__links a span{overflow-wrap:anywhere;min-width:0}
+@media(max-width:900px){
+ .site-header{align-items:center}
+ .brand{padding:0 8px 0 0;gap:10px;flex-shrink:0}
+ .brand__name{display:inline;font-size:16px}
+ .site-nav{margin-left:auto;padding:8px;background:rgba(22,9,35,.88);flex-shrink:0}
+ .site-nav>a{display:none!important}
+ .mobile-menu{display:block;pointer-events:auto;color:#f6e8ff}
+ .mobile-menu summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;background:#160923;border:1px solid #b78cce;border-radius:10px;font-size:16px;font-weight:600}
+ .mobile-menu summary::-webkit-details-marker{display:none}
+ .mobile-menu[open] summary{background:#4a1f6e}
+ .mobile-menu nav{position:absolute;right:0;top:calc(100% + 10px);display:grid;width:min(270px,calc(100vw - 32px));padding:8px;background:#22102f;border:1px solid #b78cce;border-radius:12px;box-shadow:0 12px 40px #0008}
+ .mobile-menu nav a{display:flex;align-items:center;min-height:48px;padding:10px 16px;font-size:16px;text-decoration:none;border-radius:8px}
+ .mobile-menu nav a:hover,.mobile-menu nav a:focus-visible{background:#4a1f6e}
+ .launch__cta p{max-width:270px!important;letter-spacing:.08em!important}
+}
+@media(max-height:500px) and (orientation:landscape){
+ .sheet__name{top:85px}.sheet__eyebrow{font-size:10px}.sheet__title{font-size:18vh}.launch__cta{bottom:16px}.launch__cta p{display:none}.sheet__block{display:none}
+}
+
+.launch__work{color:#f6e8ff;text-shadow:0 1px 8px #160923;font-size:16px;min-height:32px;display:inline-flex;align-items:center}
+
+.sheet__tagline{font-size:clamp(18px,1.7vw,24px);line-height:1.25;max-width:560px;color:#e4ecff;font-weight:500;letter-spacing:-.02em}.case__glance dd{overflow-wrap:anywhere}@media(max-width:600px){.sheet__tagline{max-width:290px}}
+
+.case__table-wrap{overflow-x:auto;margin-top:24px}.case__evidence{border-collapse:collapse;width:100%;font-size:17px;text-align:left}.case__evidence th,.case__evidence td{padding:16px 18px;border:1px solid #8460a4;line-height:1.4}.case__evidence thead{color:#c4fc8a}.case__evidence th{font-weight:500}.case__evidence tbody th{width:45%}
+.work-picker{position:fixed;left:24px;top:110px;z-index:21;color:#f6e8ff;max-width:calc(100vw - 48px)}.work-picker>summary{list-style:none;cursor:pointer;background:#22102feb;border:1px solid #b78cce;border-radius:10px;min-height:44px;display:flex;align-items:center;padding:0 16px;font-size:16px;box-shadow:0 6px 20px #0005}.work-picker>summary::-webkit-details-marker{display:none}.work-picker nav{display:grid;padding:12px;background:#22102f;border:1px solid #b78cce;border-radius:12px;width:280px;max-width:calc(100vw - 48px);max-height:calc(100svh - 200px);overflow-y:auto;margin-top:8px}.work-picker nav p{color:#c4fc8a;font-size:13px;padding:8px 12px}.work-picker nav a{padding:10px 12px;min-height:42px;font-size:16px;border-radius:8px}.work-picker nav a:hover,.work-picker nav a:focus-visible{background:#4a1f6e}.work[data-mode="case"]~.work-picker{display:none}body:has(.work[data-mode="case"]) .work-picker{display:none}
+@media(max-width:600px){.work-picker{left:16px;top:82px}.case__evidence{font-size:15px}.case__evidence th,.case__evidence td{padding:12px 10px}}
+body:has(.mobile-menu[open]) .work-picker{visibility:hidden}
